@@ -7,3 +7,5 @@ dist/
 build/
 .idea/
 .vscode/settings.json
+.vercel
+.env*.local
